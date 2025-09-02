@@ -1,0 +1,50 @@
+{
+  "name": "waypartner-service-center-app",
+  "version": "2.1.0",
+  "description": "WayPartner Service Center Management - Customer-facing Application",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5175",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "npm run build",
+    "deploy": "vercel --prod",
+    "deploy:staging": "vercel"
+  },
+  "keywords": [
+    "service-center",
+    "vehicle-maintenance",
+    "green-coins",
+    "fleet-management",
+    "automotive",
+    "india"
+  ],
+  "homepage": "https://waypartner-service.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waypartner/service-center-app"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "sonner": "^1.4.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "framer-motion": "^10.16.16",
+    "date-fns": "^2.30.0",
+    "recharts": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.8",
+    "tailwindcss": "^4.0.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

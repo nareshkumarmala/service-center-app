@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO Meta Tags -->
+  <title>WayPartner - Professional Vehicle Service Centers in India</title>
+  <meta name="description" content="Find trusted vehicle service centers across India. Book maintenance, earn Green Coins (1 coin per km), and manage your fleet with WayPartner's digital platform." />
+  <meta name="keywords" content="vehicle service center, car maintenance, bike service, fleet management, Green Coins, automotive service, India, Hyderabad, vehicle inspection" />
+  <meta name="author" content="WayPartner India" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="revisit-after" content="7 days" />
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WayPartner - Professional Vehicle Service Centers" />
+  <meta property="og:description" content="Book vehicle maintenance, earn Green Coins, and manage your fleet with India's leading service center platform." />
+  <meta property="og:url" content="https://waypartner-service.vercel.app" />
+  <meta property="og:site_name" content="WayPartner" />
+  <meta property="og:locale" content="en_IN" />
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WayPartner - Vehicle Service Centers" />
+  <meta name="twitter:description" content="Professional vehicle maintenance and fleet management platform in India." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.ico" />
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#088145" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://api.supabase.co" />
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "WayPartner",
+    "description": "Professional vehicle service center management platform",
+    "url": "https://waypartner-service.vercel.app",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-40-1234-5678",
+      "contactType": "customer support"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IN",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana"
+    },
+    "sameAs": [
+      "https://linkedin.com/company/waypartner",
+      "https://twitter.com/waypartner"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+  
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then((registration) => {
+            console.log('✅ Service Worker registered:', registration);
+          })
+          .catch((error) => {
+            console.log('❌ Service Worker registration failed:', error);
+          });
+      });
+    }
+  </script>
+</body>
+</html>

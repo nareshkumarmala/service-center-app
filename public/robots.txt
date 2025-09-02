@@ -1,0 +1,20 @@
+# WayPartner Service Center App - SEO Optimized
+User-agent: *
+Allow: /
+
+# Prioritize important pages
+Allow: /
+Allow: /login
+Allow: /register
+
+# Block admin or sensitive areas (if any)
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /private/
+
+# XML Sitemap
+Sitemap: https://waypartner-service.vercel.app/sitemap.xml
+
+# Crawl delay for respectful crawling
+Crawl-delay: 1
